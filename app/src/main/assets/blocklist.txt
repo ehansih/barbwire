@@ -1,0 +1,235 @@
+# BarbWire Default Blocklist
+# Common ad, tracking, and analytics domains
+# Format: one domain per line
+# Update via app menu for full 100k+ domain list
+
+# Google Ads
+ads.google.com
+adservice.google.com
+pagead2.googlesyndication.com
+googleadservices.com
+googlesyndication.com
+tpc.googlesyndication.com
+adwords.google.com
+doubleclick.net
+ad.doubleclick.net
+stats.g.doubleclick.net
+cm.g.doubleclick.net
+
+# Facebook/Meta Ads
+an.facebook.com
+connect.facebook.net
+graph.facebook.com
+staticxx.facebook.com
+pixel.facebook.com
+
+# Amazon Ads
+aax.amazon-adsystem.com
+c.amazon-adsystem.com
+z-na.amazon-adsystem.com
+fls-na.amazon.com
+
+# Twitter/X Ads
+ads-twitter.com
+advertising.twitter.com
+static.ads-twitter.com
+
+# AppLovin
+applovin.com
+a.applovin.com
+d.applovin.com
+rt.applovin.com
+img.applovin.com
+ms.applovin.com
+
+# AdColony
+adcolony.com
+adc3-launch.adcolony.com
+events3alt.adcolony.com
+
+# Admob / Google Mobile Ads
+admob.com
+googleads.g.doubleclick.net
+mobileads.google.com
+
+# Unity Ads
+unityads.unity3d.com
+auction.unityads.unity3d.com
+config.unityads.unity3d.com
+
+# Verizon / Oath
+ads.verizonmedia.com
+ads.yahoo.com
+advertising.com
+o1.aolcdn.com
+
+# MoPub
+ads.mopub.com
+mopub.com
+
+# Outbrain
+outbrain.com
+widgets.outbrain.com
+
+# Taboola
+taboola.com
+cdn.taboola.com
+trc.taboola.com
+nr-data.taboola.com
+
+# Criteo
+criteo.com
+static.criteo.net
+dis.criteo.com
+gum.criteo.com
+rtax.criteo.com
+
+# Yandex Ads
+an.yandex.ru
+yandex-ad.net
+
+# OpenX
+openx.com
+delivery.openx.com
+u.openx.net
+
+# Rubicon Project
+rubiconproject.com
+fastlane.rubiconproject.com
+pixel.rubiconproject.com
+
+# PubMatic
+pubmatic.com
+ads.pubmatic.com
+image4.pubmatic.com
+
+# Index Exchange
+casalemedia.com
+indexww.com
+
+# Sizmek
+sizmek.com
+ds.sizmek.com
+
+# Tracking & Analytics
+analytics.google.com
+google-analytics.com
+googletagmanager.com
+googletagservices.com
+ssl.google-analytics.com
+www.google-analytics.com
+segment.com
+cdn.segment.com
+api.segment.io
+mixpanel.com
+api.mixpanel.com
+cdn.mxpnl.com
+amplitude.com
+api.amplitude.com
+cdn.amplitude.com
+heap.io
+heapanalytics.com
+fullstory.com
+rs.fullstory.com
+hotjar.com
+script.hotjar.com
+static.hotjar.com
+clarity.ms
+bat.bing.com
+mc.yandex.ru
+mc.yandex.com
+
+# Sponsored content
+sponsored.bild.de
+ad.atdmt.com
+media.net
+adnxs.com
+ib.adnxs.com
+secure.adnxs.com
+
+# PopAds, PopCash etc
+popads.net
+trafficjunky.com
+trafficstars.com
+popcash.net
+popunder.net
+
+# Tracking pixels
+px.ads.linkedin.com
+tr.snapchat.com
+ct.pinterest.com
+t.co
+
+# Spyware/Telemetry
+telemetry.microsoft.com
+vortex.data.microsoft.com
+settings-win.data.microsoft.com
+watson.telemetry.microsoft.com
+browser.events.data.microsoft.com
+data.microsoft.com
+diagnostics.support.microsoft.com
+
+# Malware/adware domains
+onclickads.net
+clicksor.com
+gomoxie.com
+traffic-media.co
+propellerads.com
+mybestofferstoday.com
+pushcrew.com
+onesignal.com
+cdn.onesignal.com
+
+# Additional common ad networks
+advertising.apple.com
+iadsdk.apple.com
+adsdk.samsung.com
+samsungadhub.com
+ads.samsung.com
+ads.opera.com
+yieldmanager.com
+yieldmanager.net
+adbrite.com
+adtegrity.net
+adzerk.net
+engine.adzerk.net
+bidswitch.net
+buzzcity.com
+cpxinteractive.com
+adhese.net
+adhese.com
+netseer.com
+kontera.com
+speedbit.com
+intellitxt.com
+vibrantmedia.com
+undertone.com
+mathtag.com
+lijit.com
+zedo.com
+fetchback.com
+adjug.com
+quantserve.com
+pixel.quantserve.com
+revsci.net
+adtech.de
+imrworldwide.com
+nuggad.net
+wtp101.com
+exoclick.com
+trafficfactory.biz
+juicyads.com
+hilltopads.net
+plugrush.com
+popcorntimes.tv
+tubecorporate.com
+videoodyssey.com
+mediaplex.com
+pointroll.com
+advertising.com
+advertising.aol.com
+tacoda.net
+advertising.msn.com
+rad.msn.com
+ads1.msn.com
+ads2.msn.com

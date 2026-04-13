@@ -1,0 +1,74 @@
+name: Build BarbWire APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build & Release APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: gradle
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug --no-daemon
+
+      - name: Build Release APK
+        run: ./gradlew assembleRelease --no-daemon
+
+      - name: Rename APKs
+        run: |
+          mkdir -p artifacts
+          cp app/build/outputs/apk/debug/app-debug.apk artifacts/BarbWire-debug-v${{ github.run_number }}.apk
+          cp app/build/outputs/apk/release/app-release.apk artifacts/BarbWire-v${{ github.run_number }}.apk
+
+      - name: Upload APK artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: BarbWire-APKs
+          path: artifacts/
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: "BarbWire v1.0.${{ github.run_number }}"
+          body: |
+            ## BarbWire v1.0.${{ github.run_number }}
+
+            System-wide DNS ad blocker for Android.
+
+            ### Install
+            1. Download `BarbWire-v1.0.${{ github.run_number }}.apk`
+            2. Enable "Install unknown apps" on your phone
+            3. Install and tap **Turn On**
+            4. Accept the VPN permission prompt
+
+            ### What's blocked
+            - Google Ads, Facebook Ads, Amazon Ads
+            - Unity Ads, AdMob, AppLovin
+            - Tracking pixels, analytics
+            - 500+ bundled domains (tap "Update Blocklist" for 100k+ domains)
+
+            ### Files
+            - `BarbWire-v*.apk` — Release build (use this)
+            - `BarbWire-debug-v*.apk` — Debug build (for testing)
+          files: artifacts/*.apk
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

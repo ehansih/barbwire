@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BarbWire</string>
+    <string name="status_active">Active — blocking ads</string>
+    <string name="status_inactive">Inactive</string>
+    <string name="btn_turn_on">Turn On</string>
+    <string name="btn_turn_off">Turn Off</string>
+</resources>
